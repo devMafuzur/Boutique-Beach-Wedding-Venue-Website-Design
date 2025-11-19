@@ -1,0 +1,603 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paradise Beach Weddings - Where Dreams Meet the Ocean</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#0ea5e9',secondary:'#f59e0b'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <style>
+        :where([class^="ri-"])::before { content: "\f3c2"; }
+        .font-playfair { font-family: 'Playfair Display', serif; }
+        .font-inter { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="font-inter">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0">
+                    <h1 class="text-2xl font-playfair font-bold text-gray-900">Paradise Beach Weddings</h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#gallery" class="text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Gallery</a>
+                        <a href="#packages" class="text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Packages</a>
+                        <a href="#about" class="text-gray-700 hover:text-primary transition-colors duration-200 font-medium">About</a>
+                        <a href="#contact" class="text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Contact</a>
+                        <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 transition-colors duration-200 font-medium whitespace-nowrap">Book Now</button>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="w-8 h-8 flex items-center justify-center text-gray-700">
+                        <i class="ri-menu-line ri-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-100">
+            <div class="px-4 pt-2 pb-3 space-y-1">
+                <a href="#gallery" class="block px-3 py-2 text-gray-700 hover:text-primary">Gallery</a>
+                <a href="#packages" class="block px-3 py-2 text-gray-700 hover:text-primary">Packages</a>
+                <a href="#about" class="block px-3 py-2 text-gray-700 hover:text-primary">About</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 hover:text-primary">Contact</a>
+                <button class="w-full mt-2 bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 transition-colors duration-200 font-medium whitespace-nowrap">Book Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden" style="background-image: url('https://readdy.ai/api/search-image?query=Breathtaking%20beach%20wedding%20ceremony%20setup%20at%20golden%20hour%20with%20crystal%20clear%20turquoise%20ocean%20waters%2C%20pristine%20white%20sand%20beach%2C%20elegant%20white%20wedding%20arch%20decorated%20with%20flowing%20fabric%20and%20tropical%20flowers%2C%20romantic%20sunset%20lighting%20casting%20warm%20golden%20hues%20across%20the%20scene%2C%20luxury%20beachfront%20wedding%20venue%20with%20sophisticated%20decor%2C%20dreamy%20atmosphere%20with%20soft%20clouds%20in%20pastel%20sky%2C%20professional%20wedding%20photography%20style%2C%20high-end%20destination%20wedding%20location%2C%20serene%20and%20romantic%20ambiance%2C%20left%20side%20of%20image%20should%20blend%20seamlessly%20with%20white%20background%20for%20text%20overlay&width=1920&height=1080&seq=hero001&orientation=landscape'); background-size: cover; background-position: center;">
+        <div class="absolute inset-0 bg-gradient-to-r from-white/90 via-white/70 to-transparent"></div>
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl">
+                <h1 class="text-5xl md:text-7xl font-playfair font-bold text-gray-900 mb-6 leading-tight">Where Dreams Meet the Ocean</h1>
+                <p class="text-xl md:text-2xl text-gray-700 mb-8 leading-relaxed">Create unforgettable memories at our exclusive beachfront wedding venue. From intimate ceremonies to grand celebrations, we make your perfect day come true.</p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button class="bg-primary text-white px-8 py-4 !rounded-button hover:bg-primary/90 transition-all duration-200 font-semibold text-lg whitespace-nowrap">Book Your Dream Wedding</button>
+                    <button class="border-2 border-gray-900 text-gray-900 px-8 py-4 !rounded-button hover:bg-gray-900 hover:text-white transition-all duration-200 font-semibold text-lg whitespace-nowrap">View Gallery</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wedding Packages -->
+    <section id="packages" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-playfair font-bold text-gray-900 mb-6">Wedding Packages</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Choose from our carefully curated wedding packages designed to create the perfect celebration for your special day.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Intimate Package -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="h-64 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=Intimate%20beach%20wedding%20ceremony%20at%20sunset%20with%20small%20group%20of%20guests%2C%20romantic%20white%20wedding%20arch%20with%20flowing%20fabric%20and%20tropical%20flowers%2C%20couple%20exchanging%20vows%20on%20pristine%20white%20sand%20beach%2C%20crystal%20clear%20turquoise%20waters%2C%20golden%20hour%20lighting%2C%20elegant%20minimalist%20setup%2C%20luxury%20beachfront%20venue%2C%20dreamy%20romantic%20atmosphere%2C%20professional%20wedding%20photography%20style&width=400&height=300&seq=pkg001&orientation=landscape');"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-playfair font-bold text-gray-900 mb-2">Intimate Sunset Ceremony</h3>
+                        <p class="text-gray-600 mb-4">Perfect for couples seeking a romantic, private celebration</p>
+                        <div class="text-sm text-gray-500 mb-6">2-50 guests</div>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center text-gray-700">
+                                <div class="w-4 h-4 flex items-center justify-center mr-3">
+                                    <i class="ri-check-line text-primary"></i>
+                                </div>
+                                Beachfront ceremony setup
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <div class="w-4 h-4 flex items-center justify-center mr-3">
+                                    <i class="ri-check-line text-primary"></i>
+                                </div>
+                                Professional photography (4 hours)
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <div class="w-4 h-4 flex items-center justify-center mr-3">
+                                    <i class="ri-check-line text-primary"></i>
+                                </div>
+                                Bridal suite access
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <div class="w-4 h-4 flex items-center justify-center mr-3">
+                                    <i class="ri-check-line text-primary"></i>
+                                </div>
+                                Champagne toast
+                            </li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-3xl font-bold text-gray-900">$8,500</span>
+                                <span class="text-gray-500">starting</span>
+                            </div>
+                            <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 transition-colors duration-200 font-medium whitespace-nowrap">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Classic Package -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 ring-2 ring-primary">
+                    <div class="bg-primary text-white text-center py-2 text-sm font-medium">Most Popular</div>
+                    <div class="h-64 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=Classic%20elegant%20beach%20wedding%20reception%20with%20medium%20sized%20guest%20group%2C%20beautifully%20decorated%20beachfront%20pavilion%20with%20white%20linens%20and%20tropical%20centerpieces%2C%20ocean%20view%20dining%20setup%2C%20romantic%20string%20lights%20and%20lanterns%2C%20sunset%20golden%20hour%20lighting%2C%20luxury%20beach%20wedding%20venue%2C%20sophisticated%20coastal%20decor%2C%20professional%20event%20photography%20style&width=400&height=300&seq=pkg002&orientation=landscape');"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-playfair font-bold text-gray-900 mb-2">Classic Beach Elegance</h3>
+                        <p class="text-gray-600 mb-4">The perfect balance of intimacy and celebration</p>
+                        <div class="text-sm text-gray-500 mb-6">51-150 guests</div>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center text-gray-700">
+                                <div class="w-4 h-4 flex items-center justify-center mr-3">
+                                    <i class="ri-check-line text-primary"></i>
+                                </div>
+                                Ceremony & reception setup
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <div class="w-4 h-4 flex items-center justify-center mr-3">
+                                    <i class="ri-check-line text-primary"></i>
+                                </div>
+                                Full-day photography & videography
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <div class="w-4 h-4 flex items-center justify-center mr-3">
+                                    <i class="ri-check-line text-primary"></i>
+                                </div>
+                                Catering & bar service
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <div class="w-4 h-4 flex items-center justify-center mr-3">
+                                    <i class="ri-check-line text-primary"></i>
+                                </div>
+                                Wedding coordinator
+                            </li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-3xl font-bold text-gray-900">$18,500</span>
+                                <span class="text-gray-500">starting</span>
+                            </div>
+                            <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 transition-colors duration-200 font-medium whitespace-nowrap">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grand Package -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="h-64 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=Grand%20luxury%20beach%20wedding%20celebration%20with%20large%20guest%20capacity%2C%20expansive%20beachfront%20reception%20area%20with%20multiple%20dining%20sections%2C%20elegant%20white%20tent%20pavilions%2C%20sophisticated%20lighting%20design%20with%20chandeliers%20and%20uplighting%2C%20ocean%20view%20dance%20floor%2C%20premium%20decor%20with%20tropical%20florals%2C%20sunset%20golden%20hour%20ambiance%2C%20high-end%20destination%20wedding%20venue%2C%20professional%20luxury%20event%20photography&width=400&height=300&seq=pkg003&orientation=landscape');"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-playfair font-bold text-gray-900 mb-2">Grand Oceanfront Celebration</h3>
+                        <p class="text-gray-600 mb-4">An unforgettable luxury experience for larger celebrations</p>
+                        <div class="text-sm text-gray-500 mb-6">151-300 guests</div>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center text-gray-700">
+                                <div class="w-4 h-4 flex items-center justify-center mr-3">
+                                    <i class="ri-check-line text-primary"></i>
+                                </div>
+                                Multi-area venue access
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <div class="w-4 h-4 flex items-center justify-center mr-3">
+                                    <i class="ri-check-line text-primary"></i>
+                                </div>
+                                Premium photography & videography
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <div class="w-4 h-4 flex items-center justify-center mr-3">
+                                    <i class="ri-check-line text-primary"></i>
+                                </div>
+                                Luxury catering & premium bar
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <div class="w-4 h-4 flex items-center justify-center mr-3">
+                                    <i class="ri-check-line text-primary"></i>
+                                </div>
+                                Dedicated planning team
+                            </li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-3xl font-bold text-gray-900">$35,000</span>
+                                <span class="text-gray-500">starting</span>
+                            </div>
+                            <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 transition-colors duration-200 font-medium whitespace-nowrap">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-playfair font-bold text-gray-900 mb-6">Why Choose Paradise Beach Weddings</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">We provide everything you need to create the perfect beachfront wedding experience, from stunning locations to exceptional service.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-map-pin-line ri-2x text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-playfair font-bold text-gray-900 mb-4">Exclusive Beachfront Location</h3>
+                    <p class="text-gray-600">Private access to pristine white sand beaches with crystal clear waters and breathtaking sunset views.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-service-line ri-2x text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-playfair font-bold text-gray-900 mb-4">Full-Service Planning</h3>
+                    <p class="text-gray-600">Our experienced wedding coordinators handle every detail, from setup to cleanup, ensuring a stress-free experience.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-palette-line ri-2x text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-playfair font-bold text-gray-900 mb-4">Customizable Ceremonies</h3>
+                    <p class="text-gray-600">Personalize every aspect of your wedding with our flexible packages and extensive customization options.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-camera-line ri-2x text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-playfair font-bold text-gray-900 mb-4">Professional Photography</h3>
+                    <p class="text-gray-600">Capture every precious moment with our award-winning photographers who specialize in beach weddings.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section id="gallery" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-playfair font-bold text-gray-900 mb-6">Wedding Gallery</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Discover the magic of our beachfront weddings through these beautiful moments captured at Paradise Beach Weddings.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <div class="col-span-2 row-span-2">
+                    <div class="h-full bg-cover bg-center rounded-xl" style="background-image: url('https://readdy.ai/api/search-image?query=Romantic%20beach%20wedding%20couple%20exchanging%20vows%20at%20golden%20sunset%2C%20bride%20in%20flowing%20white%20dress%20and%20groom%20in%20light%20suit%2C%20elegant%20white%20wedding%20arch%20with%20tropical%20flowers%2C%20pristine%20white%20sand%20beach%2C%20crystal%20turquoise%20ocean%2C%20warm%20golden%20lighting%2C%20professional%20wedding%20photography%2C%20dreamy%20romantic%20atmosphere%2C%20luxury%20beachfront%20ceremony&width=600&height=600&seq=gal001&orientation=squarish');"></div>
+                </div>
+                <div class="h-48 bg-cover bg-center rounded-xl" style="background-image: url('https://readdy.ai/api/search-image?query=Elegant%20beach%20wedding%20reception%20setup%20with%20white%20linens%20and%20tropical%20centerpieces%2C%20ocean%20view%20dining%20area%2C%20romantic%20string%20lights%2C%20sunset%20golden%20hour%20lighting%2C%20luxury%20beachfront%20venue%2C%20sophisticated%20coastal%20wedding%20decor%2C%20professional%20event%20photography&width=300&height=200&seq=gal002&orientation=landscape');"></div>
+                <div class="h-48 bg-cover bg-center rounded-xl" style="background-image: url('https://readdy.ai/api/search-image?query=Beautiful%20beach%20wedding%20arch%20decorated%20with%20white%20fabric%20and%20tropical%20flowers%2C%20pristine%20white%20sand%20beach%20setting%2C%20crystal%20clear%20ocean%20background%2C%20elegant%20ceremony%20setup%2C%20romantic%20sunset%20lighting%2C%20luxury%20destination%20wedding%20venue%2C%20professional%20wedding%20photography&width=300&height=200&seq=gal003&orientation=landscape');"></div>
+                <div class="h-48 bg-cover bg-center rounded-xl" style="background-image: url('https://readdy.ai/api/search-image?query=Beach%20wedding%20reception%20dance%20floor%20with%20romantic%20lighting%2C%20couples%20dancing%20under%20string%20lights%2C%20ocean%20view%20celebration%2C%20elegant%20beachfront%20party%20setup%2C%20golden%20hour%20ambiance%2C%20luxury%20wedding%20venue%2C%20joyful%20celebration%20atmosphere%2C%20professional%20event%20photography&width=300&height=200&seq=gal004&orientation=landscape');"></div>
+                <div class="h-48 bg-cover bg-center rounded-xl" style="background-image: url('https://readdy.ai/api/search-image?query=Luxury%20beach%20wedding%20bridal%20suite%20interior%20with%20ocean%20view%2C%20elegant%20white%20decor%2C%20tropical%20flowers%2C%20bride%20getting%20ready%2C%20sophisticated%20beachfront%20venue%20amenities%2C%20natural%20lighting%2C%20high-end%20wedding%20preparation%20space%2C%20professional%20photography&width=300&height=200&seq=gal005&orientation=landscape');"></div>
+                <div class="col-span-2 h-48 bg-cover bg-center rounded-xl" style="background-image: url('https://readdy.ai/api/search-image?query=Aerial%20view%20of%20beachfront%20wedding%20venue%20with%20multiple%20ceremony%20and%20reception%20areas%2C%20pristine%20white%20sand%20beach%2C%20crystal%20turquoise%20ocean%2C%20elegant%20wedding%20setups%2C%20tropical%20paradise%20location%2C%20luxury%20destination%20wedding%20venue%2C%20professional%20drone%20photography&width=600&height=200&seq=gal006&orientation=landscape');"></div>
+                <div class="h-48 bg-cover bg-center rounded-xl" style="background-image: url('https://readdy.ai/api/search-image?query=Beach%20wedding%20cocktail%20hour%20setup%20with%20elegant%20bar%20service%2C%20tropical%20drinks%2C%20ocean%20view%20terrace%2C%20sophisticated%20beachfront%20venue%2C%20golden%20hour%20lighting%2C%20luxury%20wedding%20reception%2C%20professional%20event%20photography%2C%20coastal%20celebration%20atmosphere&width=300&height=200&seq=gal007&orientation=landscape');"></div>
+                <div class="h-48 bg-cover bg-center rounded-xl" style="background-image: url('https://readdy.ai/api/search-image?query=Romantic%20beach%20wedding%20couple%20portrait%20at%20sunset%2C%20bride%20and%20groom%20walking%20on%20pristine%20white%20sand%2C%20flowing%20wedding%20dress%2C%20crystal%20clear%20ocean%20background%2C%20golden%20hour%20lighting%2C%20professional%20wedding%20photography%2C%20dreamy%20beachfront%20location%2C%20luxury%20destination%20wedding&width=300&height=200&seq=gal008&orientation=landscape');"></div>
+            </div>
+            <div class="text-center mt-12">
+                <button class="bg-primary text-white px-8 py-3 !rounded-button hover:bg-primary/90 transition-colors duration-200 font-medium whitespace-nowrap">View Full Gallery</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-playfair font-bold text-gray-900 mb-6">What Our Couples Say</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Read testimonials from couples who celebrated their special day at Paradise Beach Weddings.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-2xl p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-secondary">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-6 italic">"Paradise Beach Weddings made our dream wedding come true. The location was absolutely stunning, and the team took care of every detail. Our guests are still talking about how magical it was!"</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full mr-4"></div>
+                        <div>
+                            <div class="font-semibold text-gray-900">Sarah & Michael Johnson</div>
+                            <div class="text-sm text-gray-500">Married June 15, 2024</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 rounded-2xl p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-secondary">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-6 italic">"From the initial planning to the last dance, everything was perfect. The photography was incredible, and the sunset ceremony was more beautiful than we ever imagined."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full mr-4"></div>
+                        <div>
+                            <div class="font-semibold text-gray-900">Emma & David Rodriguez</div>
+                            <div class="text-sm text-gray-500">Married August 22, 2024</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 rounded-2xl p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-secondary">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-6 italic">"The team at Paradise Beach Weddings exceeded all our expectations. Their attention to detail and professional service made our wedding day stress-free and absolutely magical."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full mr-4"></div>
+                        <div>
+                            <div class="font-semibold text-gray-900">Jessica & Ryan Thompson</div>
+                            <div class="text-sm text-gray-500">Married September 10, 2024</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Venue Features -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-playfair font-bold text-gray-900 mb-6">Venue Features & Amenities</h2>
+                    <p class="text-xl text-gray-600 mb-8">Our beachfront venue offers everything you need for the perfect wedding celebration, with luxury amenities and stunning natural beauty.</p>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 flex items-center justify-center mr-3">
+                                <i class="ri-check-line text-primary ri-lg"></i>
+                            </div>
+                            <span class="text-gray-700">Private Beach Access</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 flex items-center justify-center mr-3">
+                                <i class="ri-check-line text-primary ri-lg"></i>
+                            </div>
+                            <span class="text-gray-700">Luxury Bridal Suite</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 flex items-center justify-center mr-3">
+                                <i class="ri-check-line text-primary ri-lg"></i>
+                            </div>
+                            <span class="text-gray-700">Reception Pavilion</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 flex items-center justify-center mr-3">
+                                <i class="ri-check-line text-primary ri-lg"></i>
+                            </div>
+                            <span class="text-gray-700">Professional Sound System</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 flex items-center justify-center mr-3">
+                                <i class="ri-check-line text-primary ri-lg"></i>
+                            </div>
+                            <span class="text-gray-700">Full Catering Kitchen</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 flex items-center justify-center mr-3">
+                                <i class="ri-check-line text-primary ri-lg"></i>
+                            </div>
+                            <span class="text-gray-700">Parking for 200+ Guests</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 flex items-center justify-center mr-3">
+                                <i class="ri-check-line text-primary ri-lg"></i>
+                            </div>
+                            <span class="text-gray-700">Climate-Controlled Spaces</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 flex items-center justify-center mr-3">
+                                <i class="ri-check-line text-primary ri-lg"></i>
+                            </div>
+                            <span class="text-gray-700">Professional Lighting</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-96 bg-cover bg-center rounded-2xl" style="background-image: url('https://readdy.ai/api/search-image?query=Aerial%20view%20of%20luxury%20beachfront%20wedding%20venue%20showing%20multiple%20ceremony%20and%20reception%20areas%2C%20pristine%20white%20sand%20beach%20with%20crystal%20turquoise%20ocean%2C%20elegant%20pavilions%20and%20dining%20spaces%2C%20tropical%20landscaping%2C%20professional%20venue%20photography%2C%20high-end%20destination%20wedding%20location%2C%20comprehensive%20wedding%20facilities&width=600&height=400&seq=venue001&orientation=landscape');"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-playfair font-bold text-gray-900 mb-6">Contact Us</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Ready to start planning your dream beach wedding? Get in touch with our team to schedule a site visit and discuss your perfect day.</p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="bg-gray-50 rounded-2xl p-8">
+                    <h3 class="text-2xl font-playfair font-bold text-gray-900 mb-6">Send Us a Message</h3>
+                    <form class="space-y-6">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Name *</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Your full name">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Email *</label>
+                                <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="your@email.com">
+                            </div>
+                        </div>
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Phone</label>
+                                <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="(555) 123-4567">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Wedding Date</label>
+                                <input type="date" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Guest Count</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm pr-8">
+                                <option>Select guest count</option>
+                                <option>2-50 guests</option>
+                                <option>51-150 guests</option>
+                                <option>151-300 guests</option>
+                                <option>300+ guests</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Tell us about your dream wedding..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary text-white py-3 px-6 !rounded-button hover:bg-primary/90 transition-colors duration-200 font-medium whitespace-nowrap">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div>
+                    <h3 class="text-2xl font-playfair font-bold text-gray-900 mb-6">Get In Touch</h3>
+                    <div class="space-y-6 mb-8">
+                        <div class="flex items-start">
+                            <div class="w-6 h-6 flex items-center justify-center mr-4 mt-1">
+                                <i class="ri-map-pin-line text-primary ri-lg"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-gray-900">Address</div>
+                                <div class="text-gray-600">123 Paradise Beach Drive<br>Coastal Bay, FL 33139</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-6 h-6 flex items-center justify-center mr-4 mt-1">
+                                <i class="ri-phone-line text-primary ri-lg"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-gray-900">Phone</div>
+                                <div class="text-gray-600">(555) 123-BEACH</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-6 h-6 flex items-center justify-center mr-4 mt-1">
+                                <i class="ri-mail-line text-primary ri-lg"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-gray-900">Email</div>
+                                <div class="text-gray-600">hello@paradisebeachweddings.com</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-6 h-6 flex items-center justify-center mr-4 mt-1">
+                                <i class="ri-time-line text-primary ri-lg"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-gray-900">Hours</div>
+                                <div class="text-gray-600">Monday - Friday: 9 AM - 6 PM<br>Saturday - Sunday: 10 AM - 4 PM</div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="w-full bg-secondary text-white py-3 px-6 !rounded-button hover:bg-secondary/90 transition-colors duration-200 font-medium mb-8 whitespace-nowrap">Schedule Site Visit</button>
+                    
+                    <!-- Map -->
+                    <div class="h-64 bg-cover bg-center rounded-xl" style="background-image: url('https://public.readdy.ai/gen_page/map_placeholder_1280x720.png');"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div class="md:col-span-2">
+                    <h3 class="text-2xl font-playfair font-bold mb-4">Paradise Beach Weddings</h3>
+                    <p class="text-gray-300 mb-6 max-w-md">Creating unforgettable beachfront wedding experiences where dreams meet the ocean. Your perfect day awaits at our exclusive coastal venue.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors duration-200">
+                            <i class="ri-instagram-line"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors duration-200">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors duration-200">
+                            <i class="ri-pinterest-line"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-white transition-colors duration-200">Wedding Packages</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors duration-200">Photo Gallery</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors duration-200">Venue Tour</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors duration-200">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Newsletter</h4>
+                    <p class="text-gray-300 text-sm mb-4">Get wedding planning tips and special offers</p>
+                    <div class="flex gap-2">
+                        <input type="email" placeholder="Your email" class="flex-1 px-3 py-2 bg-gray-800 border border-gray-700 rounded-lg text-sm focus:ring-2 focus:ring-primary focus:border-transparent">
+                        <button class="bg-primary text-white px-4 py-2 !rounded-button hover:bg-primary/90 transition-colors duration-200 text-sm whitespace-nowrap">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <div class="text-gray-400 text-sm">© 2024 Paradise Beach Weddings. All rights reserved.</div>
+                <div class="flex space-x-6 text-gray-400 text-sm mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition-colors duration-200">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors duration-200">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script id="mobile-menu-script">
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileMenuButton.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+    </script>
+
+    <script id="smooth-scroll-script">
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('a[href^="#"]');
+            
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    if (targetElement) {
+                        const offsetTop = targetElement.offsetTop - 80;
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'xZ3xBqjsdHih52tZkmCcHg';
+    window.host = 'readdy.ai';
+</script>
+</body>
+</html>
